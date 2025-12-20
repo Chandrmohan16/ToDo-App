@@ -1,18 +1,45 @@
-# React + Vite
+# ✅ ToDo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, clean, and **ToDo Application** built to manage daily tasks efficiently. The app allows users to add, update, and delete tasks with a smooth and user-friendly interface.
 
-Open http:[Demo link](//localhost:3000) or [site link](https://chandrmohan16.github.io/ToDo-App/)with your browser to see the result
+🔗 **Live Demo:**  
+[Click here](https://chandrmohan16.github.io/ToDo-App/)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Clean and minimal UI
+- Fast and lightweight
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Frontend: HTML, CSS, JavaScript / React
+- Styling: CSS / Tailwind CSS
+- Deployment: GitHub Pages
+- Version Control: Git & GitHub
+
+---
+
+## Project Structure
+ToDo-App/
+│
+├── dist/                    # Production build output
+├── node_modules/            # Installed dependencies
+├── public/                  # Static assets
+├── src/                     # Application source code
+│
+├── .gitignore               # Git ignore rules
+├── eslint.config.js         # ESLint configuration
+├── index.html               # App entry HTML file
+├── package.json             # Project dependencies & scripts
+├── package-lock.json        # Dependency lock file
+├── README.md                # Project documentation
+└── v
+
+
